@@ -2,9 +2,9 @@
 
 Deep Learning final project for **Epsilon AI**. A convolutional neural network looks at a photo and answers two questions: **is there fire?** and **is there smoke?** (multi-label image classification).
 
-> Part of the Epsilon AI Deep Learning course. Main course repository: **(paste the link to the main Epsilon AI repo here)**
+> Part of the Epsilon AI Deep Learning course. Main course repository: **https://epsilonaiglobal.com/**
 
-🔗 **Live app:** (paste your Hugging Face Space link here)
+🔗 **Live app:** 
 
 ## Problem
 
