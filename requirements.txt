@@ -1,4 +1,5 @@
+streamlit>=1.50
 tensorflow-cpu==2.22.0
-gradio>=4.44.0
 numpy
+pandas
 Pillow
