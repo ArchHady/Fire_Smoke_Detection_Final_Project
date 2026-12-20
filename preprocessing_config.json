@@ -1,0 +1,16 @@
+{
+  "model_file": "fire_smoke_best_model.keras",
+  "model_name": "CNN (tuned)",
+  "img_size": 128,
+  "color_mode": "RGB",
+  "resize": "tf.image.resize (bilinear), then round to 0-255 integers",
+  "rescale_divisor": 255.0,
+  "classes": [
+    "fire",
+    "smoke"
+  ],
+  "thresholds": {
+    "fire": 0.11495885252952576,
+    "smoke": 0.08702454715967178
+  }
+}
