@@ -4,7 +4,7 @@ Deep Learning final project for **Epsilon AI**. A convolutional neural network l
 
 > Part of the Epsilon AI Deep Learning course. Main course repository: **https://epsilonaiglobal.com/**
 
-> 🔗 Live app:**https://firesmokedetectionfinalproject.streamlit.app/**
+> 🔗 **Live app**: **https://firesmokedetectionfinalproject.streamlit.app/**
 
 ## Problem
 
